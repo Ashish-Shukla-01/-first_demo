@@ -1,2 +1,3 @@
-# -first_demo
-This is my first Git repository
+# First_demo
+This is my first Git repository.
+Author - Ashish Shukla
